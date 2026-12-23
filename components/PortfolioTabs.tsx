@@ -101,7 +101,7 @@ export default function PortfolioTabs({ projects }: { projects: Project[] }) {
               )}
               <span className="relative flex items-center px-3 py-2">
                 <span className="relative h-6 w-11 shrink-0 overflow-hidden rounded-[3px] bg-paper">
-                  <Image src={p.logo} alt={p.client} fill sizes="44px" className="object-contain p-0.5" />
+                  <Image src={p.logo} alt={p.client} fill sizes="44px" loading="eager" className="object-contain p-0.5" />
                 </span>
               </span>
             </button>
@@ -152,6 +152,7 @@ export default function PortfolioTabs({ projects }: { projects: Project[] }) {
                     alt={project.client}
                     fill
                     sizes="64px"
+                    loading="eager"
                     className="object-contain object-left"
                   />
                 </span>

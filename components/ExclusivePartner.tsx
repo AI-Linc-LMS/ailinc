@@ -40,6 +40,7 @@ export default function ExclusivePartner() {
               width={1024}
               height={790}
               sizes="170px"
+              loading="eager"
               className="h-auto w-[150px] shrink-0 md:ml-2 md:w-[170px]"
             />
             <span className="block flex-1">

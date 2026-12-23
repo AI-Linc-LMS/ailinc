@@ -64,6 +64,7 @@ function LogoGroup({
                 alt={c.name}
                 fill
                 sizes="144px"
+                loading="eager"
                 className="object-contain"
               />
             </div>
@@ -114,6 +115,7 @@ function MarqueeRow({
               alt={c.name}
               fill
               sizes="160px"
+              loading="eager"
               className="object-contain"
             />
           </div>
