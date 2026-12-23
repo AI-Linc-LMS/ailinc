@@ -215,6 +215,14 @@ export const domainImages: Record<string, string> = {
   "Real Estate": "/images/domains/real-estate.jpg",
 };
 
+export const exclusivePartner = {
+  name: "MarkUp",
+  body: "On-the-job training in Marketing and HR, with real projects and real companies. Based in Hyderabad.",
+  // Served from the partner's own site; its host is allowed in next.config.mjs.
+  logo: "https://mark-up.in/logo.png",
+  href: "https://www.mark-up.in",
+};
+
 export const clientLogos = [
   { name: "Accreqo", logo: "/logos/clients/accreqo.png" },
   { name: "RTIH", logo: "/logos/clients/rtih.png" },

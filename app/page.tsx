@@ -2,6 +2,7 @@ import Nav from "@/components/Nav";
 import BrandMark from "@/components/BrandMark";
 import Hero from "@/components/Hero";
 import Company from "@/components/Company";
+import ExclusivePartner from "@/components/ExclusivePartner";
 import ClientLogos from "@/components/ClientLogos";
 import Carousel from "@/components/Carousel";
 import Portfolio from "@/components/Portfolio";
@@ -39,6 +40,8 @@ export default function Page() {
       <Portfolio />
 
       <Engagements />
+
+      <ExclusivePartner />
 
       <ClientLogos />
 
